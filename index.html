@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AA Fabrics | Brand Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+
+body {
+  background:#f8f3eb;
+  color:#493a2e;
+  font-family:'Poppins',sans-serif;
+}
+
+header {
+  padding:25px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#fffaf2;
+  flex-wrap:wrap;
+}
+
+.logo {
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  color:#9a774b;
+}
+
+nav a {
+  text-decoration:none;
+  color:#493a2e;
+  margin:10px;
+  font-size:14px;
+}
+
+.hero {
+  padding:110px 20px;
+  text-align:center;
+  background:#eee2d2;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:58px;
+  color:#80613e;
+}
+
+.hero p {
+  max-width:650px;
+  margin:20px auto;
+  line-height:2;
+}
+
+section {
+  padding:75px 8%;
+  text-align:center;
+}
+
+h2 {
+  font-family:'Playfair Display',serif;
+  font-size:38px;
+  margin-bottom:25px;
+  color:#80613e;
+}
+
+.description {
+  max-width:750px;
+  margin:auto;
+  line-height:2;
+}
+
+.cards {
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:35px;
+}
+
+.card {
+  background:#eee2d2;
+  border:1px solid #d4bd9c;
+  padding:45px 25px;
+  width:290px;
+}
+
+.card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  margin-bottom:15px;
+}
+
+.work {
+  background:#fffaf2;
+}
+
+.work-box {
+  background:#eee2d2;
+  border:1px solid #d4bd9c;
+  padding:45px 20px;
+  width:250px;
+  color:#9a774b;
+  font-family:'Playfair Display',serif;
+  font-size:21px;
+}
+
+.contact {
+  background:#eee2d2;
+}
+
+.button {
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 30px;
+  background:#9a774b;
+  color:white;
+  text-decoration:none;
+  border-radius:3px;
+}
+
+footer {
+  background:#493a2e;
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size:38px; }
+  header { justify-content:center; gap:15px; }
+  nav { text-align:center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AA Fabrics</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#story">Our Story</a>
+    <a href="#collections">Collections</a>
+    <a href="#work">Our Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>AA Fabrics</h1>
+  <p>Where Elegance Meets Fabric.</p>
+  <p>A fashion brand portfolio showcasing our identity,
+  collections and vision.</p>
+  <a href="#about" class="button">Explore Our Portfolio</a>
+</div>
+
+<section id="about">
+  <h2>About Our Brand</h2>
+  <p class="description">
+    AA Fabrics is a clothing brand focused on stitched and
+    unstitched fashion. We aim to bring elegance, style and
+    comfort together through carefully selected fabrics
+    and beautiful clothing collections.
+  </p>
+</section>
+
+<section id="story">
+  <h2>Our Story</h2>
+  <p class="description">
+    Our vision is to make fashion feel special.
+    AA Fabrics celebrates creativity, timeless elegance
+    and personal style through clothing.
+  </p>
+</section>
+
+<section id="collections">
+  <h2>Our Collections</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Stitched</h3>
+      <p>Elegant ready-to-wear clothing.</p>
+    </div>
+    <div class="card">
+      <h3>Unstitched</h3>
+      <p>Beautiful fabrics for individual styling.</p>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <h2>Our Work</h2>
+  <p>Our design gallery will be updated with new collections.</p>
+  <div class="cards">
+    <div class="work-box">Stitched Designs</div>
+    <div class="work-box">Unstitched Fabrics</div>
+    <div class="work-box">New Arrivals</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact AA Fabrics</h2>
+  <p>For enquiries and collection details, connect with us.</p>
+  <a class="button" href="https://wa.me/923003399421" target="_blank">
+    WhatsApp Us
+  </a>
+</section>
+
+<footer>
+  © 2026 AA Fabrics | Brand Portfolio
+</footer>
+
+</body>
+</html>
